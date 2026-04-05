@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter Tight", sans-serif;
+}
+
+body {
+  background-color: rgb(255, 255, 160);
+}
+
+header,
+section {
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1,
+h2,
+p {
+  margin: 1rem 0;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+/* Para el vídeo de fondo */
+header {
+  position: relative;
+  overflow: hidden;
+}
+
+.wrapper {
+  position: absolute;
+  /* Equivale a top: 0; left: 0; right: 0; bottom: 0; */
+  inset: 0;
+  /* El vídeo se sitúa detrás del contenido de la cabecera y no interfiere con la interacción del usuario */
+  z-index: -1;
+  pointer-events: none;
+}
+
+.wrapper > iframe {
+  position: absolute;
+  /* Para centrar el vídeo y que se adapte al tamaño del contenedor, se le asigna un tamaño proporcional a la relación de aspecto 16:9 (177.78vh de ancho y 56.25vw de alto) y se centra con transform: translate(-50%, -50%) */
+  top: 50%;
+  left: 50%;
+  width: 177.78vh; /* relación 16:9 */
+  height: 56.25vw;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  border: 0;
+}
+
+h1 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  /* Efecto cristal del h1 */
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 2rem;
+  /* Para que el efecto cristal se vea mejor, se le añade un fondo semitransparente al h1 y se aplica el filtro de desenfoque al fondo del h1 con backdrop-filter: blur(10px) */
+  backdrop-filter: blur(10px);
+}
+
+/* Para el vídeo de la sección */
+section > iframe {
+  width: 100%;
+  /* Relación de aspecto 16:9. Sirve para que se asigne el alto dinámicamente a partir del ancho, que será lo que definamos nosotros */
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  display: block;
+}
+
+/* Media queries */
+@media screen and (max-width: 900px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  header,
+  section {
+    padding: 2rem 10%;
+  }
+}

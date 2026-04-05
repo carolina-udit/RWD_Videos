@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html lang="es">
+    <head>
+        <title>Vídeos</title>
+        <meta charset="utf-8">
+        <link href="css/styles.css" rel="stylesheet" type="text/css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+    </head>
+    <body>
+        <header>
+            <!-- Contenedor que contiene el vídeo de fondo -->
+            <div class="wrapper">
+                <!-- El vídeo tiene los parámetros de configuración autoplay=1&mute=1&controls=0 para que se reproduzca automáticamente, esté en silencio y no presente los controles. Además se le borran el height y width para que se adapte al contenedor -->
+                <iframe src="https://www.youtube.com/embed/dxOLp5HP5RQ?si=Du266n2JjXBpQ8EG&autoplay=1&mute=1&controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <!-- Como el contenido de la cabecera es solo el título, no es necesario un contenedor adicional. En el caso de que haya más elementos, sí que habría que incluirlos dentro de un nuevo contenedor -->
+            <h1>Vídeos y su adaptación a distintos tamaños de pantalla</h1>
+        </header>
+        <section>
+            <h2>Sección</h2>
+            <p>En esta sección hay un vídeo de YouTube que se adapta según el tamaño de pantalla. Los vídeos de YouTube se insertan a través de un elemento <em>iframe</em> porque lo que se incrusta en la página no es el vídeo en sí, sino un contenedor que lo reproduce.</p>
+            <iframe src="https://www.youtube.com/embed/dxOLp5HP5RQ?si=Du266n2JjXBpQ8EG&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+    </body>
+</html>
